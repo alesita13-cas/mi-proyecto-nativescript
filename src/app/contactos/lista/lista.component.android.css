@@ -1,0 +1,17 @@
+.contacto-item {
+  padding: 15;
+  background-color: #e8f5e9;
+  border-bottom-width: 1;
+  border-bottom-color: #a5d6a7;
+}
+
+.nombre {
+  font-size: 18;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.telefono {
+  font-size: 14;
+  color: #388e3c;
+}

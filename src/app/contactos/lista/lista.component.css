@@ -1,0 +1,22 @@
+.plataforma {
+  font-size: 12;
+  color: #888888;
+  margin: 10;
+}
+
+.contacto-item {
+  padding: 15;
+  border-bottom-width: 1;
+  border-bottom-color: #dddddd;
+}
+
+.nombre {
+  font-size: 18;
+  font-weight: bold;
+  color: #333333;
+}
+
+.telefono {
+  font-size: 14;
+  color: #666666;
+}

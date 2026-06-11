@@ -1,0 +1,14 @@
+<ActionBar title="Contactos"></ActionBar>
+
+<StackLayout>
+  <Label [text]="'Plataforma: ' + plataforma" class="plataforma"></Label>
+  
+  <ListView [items]="contactos">
+    <ng-template let-contacto="item">
+      <StackLayout class="contacto-item" (tap)="verDetalle(contacto.id)">
+        <Label [text]="contacto.nombre" class="nombre"></Label>
+        <Label [text]="contacto.telefono" class="telefono"></Label>
+      </StackLayout>
+    </ng-template>
+  </ListView>
+</StackLayout>

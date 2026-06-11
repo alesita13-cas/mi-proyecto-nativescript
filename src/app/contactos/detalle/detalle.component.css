@@ -1,0 +1,23 @@
+.container {
+  padding: 20;
+}
+
+.titulo {
+  font-size: 20;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 20;
+}
+
+.info-card {
+  padding: 20;
+  border-radius: 10;
+  border-width: 1;
+  border-color: #dddddd;
+}
+
+.info-label {
+  font-size: 16;
+  color: #444444;
+  margin-bottom: 10;
+}

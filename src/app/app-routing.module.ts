@@ -24,6 +24,10 @@ const routes: Routes = [
     path: 'settings',
     loadChildren: () => import('~/app/settings/settings.module').then((m) => m.SettingsModule),
   },
+  {
+    path: 'contactos',
+    loadChildren: () => import('~/app/contactos/contactos.module').then((m) => m.ContactosModule),
+  },
 ]
 
 @NgModule({
